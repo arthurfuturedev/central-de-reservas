@@ -1,0 +1,11 @@
+origem,destino,minutos
+ginasio_coberto,quadra_externa_1,3
+ginasio_coberto,quadra_externa_2,4
+ginasio_coberto,campo_futebol,7
+ginasio_coberto,piscina_semi,5
+quadra_externa_1,sala_teorica_esporte,6
+piscina_semi,academia_campus,8
+campo_futebol,almoxarifado_esporte,4
+sala_arbitragem,ginasio_coberto,2
+sala_teorica_esporte,academia_campus,9
+quadra_externa_2,campo_futebol,5

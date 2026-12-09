@@ -1,0 +1,66 @@
+id,instante_pedido,recurso,inicio,fim,solicitante_tipo,numero_pessoas,desfecho
+1,568,PIS-01,3510,3600,uso livre,38,observado_campo
+2,1987,QUA-02,3390,3480,aula regular,19,observado_campo
+3,3443,QUA-01,6720,6780,projeto ou extensão,6,observado_campo
+4,4863,EQP-01,7740,7830,evento institucional,4,observado_campo
+5,540,GIN-01,6360,6420,uso livre,17,observado_campo
+6,1999,EQP-01,5220,5340,uso livre,4,observado_campo
+7,3430,QUA-02,6540,6630,evento institucional,13,observado_campo
+8,4904,SAL-01,7680,7800,aula regular,13,observado_campo
+9,549,QUA-01,3390,3480,projeto ou extensão,5,observado_campo
+10,550,GIN-01,6360,6420,projeto ou extensão,22,observado_campo
+11,3476,EQP-02,5220,5310,aula regular,2,observado_campo
+12,4902,PIS-01,6240,6330,projeto ou extensão,18,observado_campo
+13,540,CAM-01,2280,2400,projeto ou extensão,20,observado_campo
+14,1987,SAL-01,5070,5160,aula regular,21,observado_campo
+15,560,GIN-01,6360,6420,uso livre,7,observado_campo
+16,4882,EQP-02,6330,6390,uso livre,1,observado_campo
+17,569,QUA-02,3450,3570,uso livre,25,observado_campo
+18,2014,PIS-01,5040,5130,uso livre,33,observado_campo
+19,3456,SAL-02,6390,6480,aula regular,16,observado_campo
+20,570,GIN-01,6360,6420,projeto ou extensão,34,observado_campo
+21,577,CAM-01,2220,2310,projeto ou extensão,12,observado_campo
+22,2029,CAM-01,5280,5400,aula regular,37,observado_campo
+23,3461,EQP-01,5190,5310,aula regular,1,observado_campo
+24,4898,EQP-02,6840,6960,aula regular,2,observado_campo
+25,1980,GIN-01,6360,6420,uso livre,37,observado_campo
+26,2009,CAM-01,3960,4050,aula regular,24,observado_campo
+27,3451,AUD-01,6360,6450,projeto ou extensão,25,observado_campo
+28,4878,EQP-01,6480,6540,aula regular,5,observado_campo
+29,574,PIS-01,2220,2340,uso livre,11,observado_campo
+30,1990,GIN-01,6360,6420,projeto ou extensão,16,observado_campo
+31,3455,SAL-01,4920,5010,uso livre,8,observado_campo
+32,4871,CAM-01,7890,7950,projeto ou extensão,18,observado_campo
+33,550,SAL-01,2520,2580,uso livre,29,observado_campo
+34,1993,AUD-01,5010,5070,projeto ou extensão,30,observado_campo
+35,2000,GIN-01,6360,6420,aula regular,29,observado_campo
+36,4912,PIS-01,8280,8340,projeto ou extensão,22,observado_campo
+37,553,QUA-01,3570,3690,projeto ou extensão,22,observado_campo
+38,2022,CAM-01,3510,3600,uso livre,19,observado_campo
+39,3464,EQP-01,6780,6900,projeto ou extensão,4,observado_campo
+40,2010,GIN-01,6360,6420,uso livre,20,observado_campo
+41,558,SAL-02,2400,2460,aula regular,38,observado_campo
+42,2009,EQP-02,5130,5250,projeto ou extensão,1,observado_campo
+43,3432,PIS-01,6810,6900,uso livre,27,observado_campo
+44,4898,QUA-02,7710,7800,aula regular,37,observado_campo
+45,3420,GIN-01,6360,6420,projeto ou extensão,38,observado_campo
+46,2013,GIN-01,3630,3750,projeto ou extensão,1,observado_campo
+47,3478,QUA-01,5250,5310,evento institucional,19,observado_campo
+48,4898,QUA-02,7890,7950,uso livre,33,observado_campo
+49,559,EQP-02,3930,3990,uso livre,2,observado_campo
+50,3430,GIN-01,6360,6420,aula regular,25,observado_campo
+51,3473,SAL-01,5100,5220,uso livre,16,observado_campo
+52,4863,EQP-01,6300,6420,uso livre,10,observado_campo
+53,585,GIN-01,2040,2130,evento institucional,2,observado_campo
+54,2005,QUA-01,3990,4080,aula regular,26,observado_campo
+55,3440,GIN-01,6360,6420,evento institucional,1,observado_campo
+56,4913,EQP-02,7770,7890,projeto ou extensão,1,observado_campo
+57,554,SAL-02,3480,3570,aula regular,6,observado_campo
+58,2014,EQP-01,4860,4950,aula regular,2,observado_campo
+59,3479,PIS-01,5190,5280,projeto ou extensão,20,observado_campo
+60,3450,GIN-01,6360,6420,uso livre,16,observado_campo
+61,583,SAL-01,2160,2250,evento institucional,13,observado_campo
+62,1986,QUA-01,3900,4020,uso livre,14,observado_campo
+63,3472,SAL-01,6660,6750,aula regular,12,observado_campo
+64,4861,EQP-01,7830,7920,projeto ou extensão,1,observado_campo
+65,4860,GIN-01,6360,6420,projeto ou extensão,39,observado_campo

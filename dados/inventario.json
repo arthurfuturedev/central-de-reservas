@@ -1,0 +1,72 @@
+[
+  {
+    "codigo": "GIN-01",
+    "tipo": "sala",
+    "capacidade": 500,
+    "local": "ginasio_coberto",
+    "observacoes": "Ginásio poliesportivo principal, piso de madeira"
+  },
+  {
+    "codigo": "QUA-01",
+    "tipo": "sala",
+    "capacidade": 40,
+    "local": "quadra_externa_1",
+    "observacoes": "Quadra descoberta de piso sintético"
+  },
+  {
+    "codigo": "QUA-02",
+    "tipo": "sala",
+    "capacidade": 40,
+    "local": "quadra_externa_2",
+    "observacoes": "Quadra descoberta de cimento"
+  },
+  {
+    "codigo": "CAM-01",
+    "tipo": "campo",
+    "capacidade": 100,
+    "local": "campo_futebol",
+    "observacoes": "Campo de futebol gramado oficial"
+  },
+  {
+    "codigo": "PIS-01",
+    "tipo": "equipamento",
+    "capacidade": 60,
+    "local": "piscina_semi",
+    "observacoes": "Piscina semiolímpica com vestiário"
+  },
+  {
+    "codigo": "AUD-01",
+    "tipo": "auditorio",
+    "capacidade": 120,
+    "local": "sala_teorica_esporte",
+    "observacoes": "Sala de palestras e reuniões da Educação Física"
+  },
+  {
+    "codigo": "SAL-01",
+    "tipo": "sala",
+    "capacidade": 30,
+    "local": "sala_arbitragem",
+    "observacoes": "Sala de apoio e materiais esportivos"
+  },
+  {
+    "codigo": "EQP-01",
+    "tipo": "equipamento",
+    "capacidade": 10,
+    "local": "almoxarifado_esporte",
+    "observacoes": "Kit de redes e bolas oficiais"
+  },
+  {
+    "codigo": "EQP-02",
+    "tipo": "equipamento",
+    "capacidade": 2,
+    "local": "almoxarifado_esporte",
+    "observacoes": "Placares eletrônicos móveis"
+  },
+  {
+    "codigo": "SAL-02",
+    "tipo": "sala",
+    "capacidade": 45,
+    "local": "academia_campus",
+    "observacoes": "Sala de musculação e treinamento funcional"
+  }
+]
